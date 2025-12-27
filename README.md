@@ -1,0 +1,2 @@
+# LoopBetaAIStudio
+LoopBetaAIStudio version
