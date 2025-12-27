@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { UserState, AppView, Message, Friend, LearningModule, TimelineEvent, LearningActivity, LoopAction } from './types';
 import { AVATAR_OPTIONS, INITIAL_CURRICULUM, SESSION_DURATION_LIMIT_MS, BETA_CODES, BETA_DURATION_MS } from './constants';
 import ChatInterface from './components/ChatInterface';
@@ -395,6 +396,7 @@ const App: React.FC = () => {
         </nav>
       )}
 
+      <SpeedInsights />
     </div>
   );
 };
